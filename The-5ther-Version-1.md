@@ -15,8 +15,20 @@ This Script is so written that it will
 play the General Synth I have created 
 for my use.
 
-5th Intervals
-Intervals
+## 5th Intervals
+https://en.wikipedia.org/wiki/Perfect_fifth
+https://en.wikipedia.org/wiki/List_of_fifth_intervals
+https://www.pianoscales.org/perfect-fifth.html
+https://www.youtube.com/watch?v=31NTpXaZE7s
+https://www.youtube.com/watch?v=lT-IAkw-RWY
+
+## Intervals
+https://en.wikipedia.org/wiki/Interval_(music)
+https://hellomusictheory.com/learn/intervals/
+https://musictheory.pugetsound.edu/mt21c/IntervalsIntroduction.html
+https://www.britannica.com/art/interval-music
+https://www.youtube.com/watch?v=2V3bvZu2Xqo
+
 Quints
 The Quint Circle
 Dominant
